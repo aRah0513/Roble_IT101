@@ -1,0 +1,33 @@
+body {
+  background: linear-gradient(135deg, #ffb6c1, #ff66a3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+.card {
+  background-color: #fff0f5;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* darker shadow for form */
+}
+.form-control {
+  border: 1px solid #ff99cc; /* visible border */
+  border-radius: 10px;
+}
+.form-control:focus {
+  border-color: #ff4d94;
+  box-shadow: 0 0 6px rgba(255, 77, 148, 0.5);
+}
+.btn-pink {
+  background-color: #ff4d94;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(255, 77, 148, 0.4);
+}
+.btn-pink:hover {
+  background-color: #e05590;
+}
